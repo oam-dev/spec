@@ -3,7 +3,9 @@
 [![Slack](https://img.shields.io/badge/slack-%23kubevela-blueviolet?logo=slack)](https://cloud-native.slack.com/archives/C01BLQ3HTJA)
 [![License: MIT](https://img.shields.io/badge/License-OWF-yellow)](https://github.com/oam-dev/spec/blob/master/LICENSE)
 [![TODOs](https://badgen.net/https/api.tickgit.com/badgen/github.com/oam-dev/spec)](https://www.tickgit.com/browse?repo=github.com/oam-dev/spec)
-[![Follow on Twitter](https://img.shields.io/twitter/follow/oam_dev.svg?style=social&logo=twitter)](https://twitter.com/intent/follow?screen_name=oam_dev)
+[![Follow on X](https://img.shields.io/twitter/follow/kubevela?style=social&logo=x)](https://x.com/kubevela)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=social)](https://www.linkedin.com/company/kubevela)
+[![YouTube](https://img.shields.io/badge/YouTube-red?style=social&logo=youtube)](https://www.youtube.com/@KubeVela)
 
 Open Application Model (OAM) is a set of standard yet higher level abstractions for modeling cloud native applications on top of today's hybrid and multi-cloud environments.
 
@@ -72,7 +74,9 @@ Security concerns should be tracked as [issues](https://github.com/oam-dev/spec/
 | Bi-weekly OAM Community Call (English) | [Zoom](https://us02web.zoom.us/j/88638962723?pwd=MVhCZnNub2t0R3BmMUNEWE9vendLUT09), [Meeting Notes](https://docs.google.com/document/d/1nqdFEyULekyksFHtFvgvFAYE-0AMHKoS3RMnaKsarjs), [Records (YouTube)](https://www.youtube.com/channel/UCSCTHhGI5XJ0SEhDHVakPAA/)  |
 | Bi-weekly APAC Friendly Meeting (Chinese)| [Zoom](https://us02web.zoom.us/j/2804785490?pwd=ZTN4ZU03UTlBZzlmVHIwTndINGM3UT09), [Meeting Notes](https://shimo.im/docs/w8CgdyYGWjtYJ3XP), [Records (BiliBili)](https://space.bilibili.com/180074935?spm_id_from=333.788.b_765f7570696e666f.2) |
 | IM Channel      | [#kubevela on CNCF Slack](https://cloud-native.slack.com/archives/C01BLQ3HTJA) (get an invite at https://slack.cncf.io) |
-| Twitter      | [@oam_dev](https://twitter.com/oam_dev) |
+| X (Twitter)  | [@kubevela](https://x.com/kubevela) |
+| LinkedIn     | [KubeVela](https://www.linkedin.com/company/kubevela) |
+| YouTube      | [@KubeVela](https://www.youtube.com/@KubeVela) |
 
 
 ## Copyrights
